@@ -17,7 +17,7 @@ app.get('/swagger', swaggerUI({ url: '/swagger/doc' }));
 app.get('/swagger/doc', (c) => c.json(openApiSpec));
 
 // Routes
-// No sign-in routes in this template: authentication is provided by global-login (SF-75, SF-168).
+// Sign-in is planned via global-login (SF-75, SF-168) and is not part of this template.
 app.route('/api/users', userRoutes);
 
 // Health check

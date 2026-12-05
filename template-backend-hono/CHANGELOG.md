@@ -13,4 +13,4 @@
 
 ### Removed
 
-- Routen `POST /api/auth/login` und `POST /api/auth/register` samt Validatoren entfernt; die Anmeldung folgt über global-login (SF-162).
+- Routen `POST /api/auth/login` und `POST /api/auth/register` samt Validatoren entfernt (SF-162); die Anmeldung folgt über global-login (SF-75, SF-168).

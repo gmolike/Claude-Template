@@ -61,7 +61,7 @@ Format basiert auf [Keep a Changelog](https://keepachangelog.com/de/1.1.0/).
 
 - `backend.code-workspace` und `frontend.code-workspace` (ersetzt durch granulare Domänen-Workspaces) (TMPL-201)
 - Flache `.scrum/{backlog,in-progress,done}` Ordner (ersetzt durch `.scrum/<domäne>/`) (TMPL-202)
-- `template-backend-hono`: Routen `POST /api/auth/login` und `POST /api/auth/register` samt ihrer Validatoren entfernt; sie prüften kein Passwort und speicherten es ungehasht. Die Anmeldung folgt über global-login (SF-162, SF-75).
+- `template-backend-hono`: Routen `POST /api/auth/login` und `POST /api/auth/register` samt ihrer Validatoren entfernt; sie prüften kein Passwort und speicherten es ungehasht (SF-162). Die Anmeldung folgt über global-login (SF-75, SF-168).
 
 ## [0.1.0] - {{CREATION_DATE}}
 
