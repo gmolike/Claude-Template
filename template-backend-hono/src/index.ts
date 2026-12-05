@@ -2,7 +2,6 @@ import { Hono } from 'hono';
 import { cors } from 'hono/cors';
 import { logger } from 'hono/logger';
 import { swaggerUI } from '@hono/swagger-ui';
-import { authRoutes } from './routes/auth';
 import { userRoutes } from './routes/users';
 import { errorHandler } from './middleware/error-handler';
 
@@ -18,7 +17,7 @@ app.get('/swagger', swaggerUI({ url: '/swagger/doc' }));
 app.get('/swagger/doc', (c) => c.json(openApiSpec));
 
 // Routes
-app.route('/api/auth', authRoutes);
+// No sign-in routes in this template: authentication is provided by global-login (SF-75, SF-168).
 app.route('/api/users', userRoutes);
 
 // Health check
