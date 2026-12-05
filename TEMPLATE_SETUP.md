@@ -1,5 +1,7 @@
 # Template Setup
 
+> **Vorlage vorerst gesperrt:** Bis zum Abschluss der Repo-Prüfung SF-71 entsteht aus dieser Vorlage kein neues Projekt, weder über „Use this template“ noch über `scripts/init.sh`. Hintergrund: Sofortmaßnahme SF-162.
+
 Dieses Projekt wurde aus dem FSD Agent Team Template erstellt.
 
 ## Ersteinrichtung

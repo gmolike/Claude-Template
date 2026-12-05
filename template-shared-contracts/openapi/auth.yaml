@@ -2,7 +2,9 @@ openapi: 3.1.0
 info:
   title: '{{PROJECT_NAME}} — Auth API'
   version: 0.1.0
-  description: Authentifizierung und Autorisierung
+  description: >-
+    Authentifizierung und Autorisierung. Hinweis: Keine Backend-Vorlage setzt
+    diese Endpunkte um (SF-162); die Anmeldung kommt über global-login (SF-75, SF-168).
 
 paths:
   /api/auth/login:

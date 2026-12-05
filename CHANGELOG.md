@@ -54,11 +54,14 @@ Format basiert auf [Keep a Changelog](https://keepachangelog.com/de/1.1.0/).
 - `package.json`: `pnpm.overrides` mit `{{REACT_VERSION}}` Platzhalter (TMPL-201)
 - `init.sh`: React-Version Abfrage und Platzhalter-Ersetzung (TMPL-201)
 - Alle Workspaces empfehlen Dotenv Official VS Code Extension
+- `README.md` und `TEMPLATE_SETUP.md`: Hinweis, dass bis zum Abschluss von SF-71 kein neues Projekt aus der Vorlage entsteht (SF-162)
+- OpenAPI-Auth-Verträge (`template-shared-contracts`, `template-orchestrator`): Hinweis, dass keine Backend-Vorlage die Auth-Endpunkte umsetzt (SF-162)
 
 ### Removed
 
 - `backend.code-workspace` und `frontend.code-workspace` (ersetzt durch granulare Domänen-Workspaces) (TMPL-201)
 - Flache `.scrum/{backlog,in-progress,done}` Ordner (ersetzt durch `.scrum/<domäne>/`) (TMPL-202)
+- `template-backend-hono`: Routen `POST /api/auth/login` und `POST /api/auth/register` samt ihrer Validatoren entfernt; sie prüften kein Passwort und speicherten es ungehasht (SF-162). Die Anmeldung folgt über global-login (SF-75, SF-168).
 
 ## [0.1.0] - {{CREATION_DATE}}
 
