@@ -1,5 +1,7 @@
 # {{PROJECT_NAME}}
 
+> **Vorlage vorerst gesperrt:** Bis zum Abschluss der Repo-Prüfung SF-71 entsteht aus dieser Vorlage kein neues Projekt, weder über „Use this template“ noch über `scripts/init.sh`. Hintergrund: Sofortmaßnahme SF-162.
+
 > {{PROJECT_DESC}}
 
 ## Tech-Stack

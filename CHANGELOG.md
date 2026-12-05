@@ -54,6 +54,7 @@ Format basiert auf [Keep a Changelog](https://keepachangelog.com/de/1.1.0/).
 - `package.json`: `pnpm.overrides` mit `{{REACT_VERSION}}` Platzhalter (TMPL-201)
 - `init.sh`: React-Version Abfrage und Platzhalter-Ersetzung (TMPL-201)
 - Alle Workspaces empfehlen Dotenv Official VS Code Extension
+- `README.md` und `TEMPLATE_SETUP.md`: Hinweis, dass bis zum Abschluss von SF-71 kein neues Projekt aus der Vorlage entsteht (SF-162)
 - OpenAPI-Auth-Verträge (`template-shared-contracts`, `template-orchestrator`): Hinweis, dass keine Backend-Vorlage die Auth-Endpunkte umsetzt (SF-162)
 
 ### Removed
